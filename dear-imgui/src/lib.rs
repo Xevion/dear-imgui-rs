@@ -319,7 +319,7 @@ mod colors;
 mod context;
 mod dock_builder;
 mod dock_space;
-mod draw;
+pub mod draw;
 mod error;
 pub mod fonts;
 pub mod input;
